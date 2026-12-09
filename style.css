@@ -18,7 +18,7 @@ body.start-screen {
 
 #start-screen {
   position: absolute;
-  top: 60%; 
+  top: 50%; 
   left: 50%;
   transform: translate(-50%, -50%);
 }
@@ -33,7 +33,7 @@ body.start-screen {
   color: #ffffff;
   cursor: pointer;
   transition: transform 0.2s ease;
-  margin-top: 260px;
+  margin-top: 300px;
 }
 
 #start-button:hover {
